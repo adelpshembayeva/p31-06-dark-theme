@@ -7,10 +7,10 @@
 | | ФИО | GitHub |
 |---|---|---|
 | Номер команды | | |
-| Студент 1 | | |
+| Студент 1 |Adel Pshembayeva |adelpshembayeva |
 | Студент 2 | | |
 
-Тема нашего приложения (из задания 3): `впишите сюда`
+Тема нашего приложения (из задания 3): `Книжный магазин`
 
 Ссылка на файл Figma команды (тот же файл, доступ «Anyone with the link → can view»):
 
@@ -21,7 +21,7 @@
 Ссылка на прототип из задания 11 (доступ «Anyone with the link → can view»):
 
 ```
-вставьте ссылку сюда
+https://www.figma.com/proto/z4mawH6DPy9Ufw7SOTpZaX/p31-%C2%B7-Adel-Pshembayeva?node-id=92-3485&t=9TiaUG1mPrGeY7GI-1&scaling=min-zoom&content-scaling=fixed&page-id=31%3A2&starting-point-node-id=92%3A3485
 ```
 
 ## Как устроен сегодняшний день
@@ -182,40 +182,39 @@
 
 | № | Экран или компонент | Элемент | Что было (число и норма, если измеряли) | Пункт списка | Что сделали |
 |---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
-
+| 1 | S1 Вход | Забыли пароль? | Высота 24 px, нужно 48 px | 2 | Увеличила высоту до 48 px |
+| 2 | S2, S3 | Фильтры | Высота 32 px, нужно 48 px | 2 | Увеличила высоту Chip до 48 px |
+| 3 | S6 Успех | Кнопка перехода | «Мои бронирования» открывала профиль | 9 | Переименовала в «В профиль» |
+| 4 | S8 Пусто | Подсказка | Неверно указано расположение сердечка | 10 | Указала верхний правый угол экрана книги |
+| 5 | S9 Ошибка | Заголовок | «Не удалось загрузить» | 8 | Заменила на «Каталог не загрузился» |
+| 6 | S5 Оформление | Самовывоз | «Заберу книгу сама» | 8 | Заменила на «Заберу книгу лично» |
 ## Тёмная палитра
 
 | Стиль | HEX |
 |---|---|
-| `Dark/Neutral/0` | |
-| `Dark/Neutral/50` | |
-| `Dark/Neutral/100` | |
-| `Dark/Neutral/300` | |
-| `Dark/Neutral/500` | |
-| `Dark/Neutral/700` | |
-| `Dark/Neutral/900` | |
-| `Dark/Primary/100` | |
-| `Dark/Primary/300` | |
-| `Dark/Primary/500` | |
-| `Dark/Primary/700` | |
-| `Dark/Primary/900` | |
+| `Dark/Neutral/0` | #141615 |
+| `Dark/Neutral/50` | #202321 |
+| `Dark/Neutral/100` | #303431 |
+| `Dark/Neutral/300` | #767E79 |
+| `Dark/Neutral/500` | #AEB7B0 |
+| `Dark/Neutral/700` | #D3DAD4 |
+| `Dark/Neutral/900` | #F0F3EF |
+| `Dark/Primary/100` | #2D3E23 |
+| `Dark/Primary/300` | #7EAC62 |
+| `Dark/Primary/500` | #AED496 |
+| `Dark/Primary/700` | #D5EBC8 |
+| `Dark/Primary/900` | #F1F8EC |
 
 ## Контраст тёмной темы
 
 | № | Текст | Фон | Контраст | AA (да / нет) |
 |---|---|---|---|---|
-| 1 | `Dark/Neutral/900` | `Dark/Neutral/0` | | |
-| 2 | `Dark/Neutral/500` | `Dark/Neutral/0` | | |
-| 3 | `Dark/Neutral/900` | `Dark/Neutral/50` | | |
-| 4 | `Dark/Neutral/500` | `Dark/Neutral/50` | | |
-| 5 | `Dark/Neutral/0` | `Dark/Primary/500` | | |
-| 6 | `Dark/Primary/700` | `Dark/Primary/100` | | |
-
+| 1 | `Dark/Neutral/900` | `Dark/Neutral/0` | 16.25 | да |
+| 2 | `Dark/Neutral/500` | `Dark/Neutral/0` | 8.83 | да |
+| 3 | `Dark/Neutral/900` | `Dark/Neutral/50` | 14.18 | да |
+| 4 | `Dark/Neutral/500` | `Dark/Neutral/50` | 7.71 | да |
+| 5 | `Dark/Neutral/0` | `Dark/Primary/500` | 10.96 | да |
+| 6 | `Dark/Primary/700` | `Dark/Primary/100` | 9.07 | да |
 ## Как сдать работу через GitHub
 
 1. Один человек из команды нажимает **Fork** и добавляет напарника: Settings → Collaborators → Add people.
